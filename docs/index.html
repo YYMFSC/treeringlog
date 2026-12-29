@@ -529,6 +529,12 @@
       <p style="margin-top:16px;font-size:14px;" data-i18n-html="fmt_link">
         Read the full <a href="https://github.com/YYMFSC/treeringlog/blob/main/DATA_FORMAT.md">DATA_FORMAT.md specification</a> including <code>media_index.json</code> and AES-256 cold backup ZIP layout.
       </p>
+      <div class="story" style="margin-top:24px;border-left-color:var(--navy);">
+        <p style="font-weight:700;margin-bottom:6px;" data-i18n="trust_t">Zero trackers. Verify it yourself.</p>
+        <p style="font-size:14.5px;color:var(--muted);" data-i18n-html="trust_d">
+          No analytics, ads, or crash-reporting SDKs. Turn on Airplane Mode—everything works offline. The app only connects to endpoints you explicitly trigger: your own AI API (<code>generativelanguage.googleapis.com</code> or custom Base URL), GitHub sync (<code>api.github.com</code>), or manual update checks (<code>yymfsc.github.io</code>). Feel free to audit traffic with RethinkDNS, NetGuard, or PCAPdroid.
+        </p>
+      </div>
     </section>
 
     <section id="story">
@@ -676,6 +682,8 @@
           fmt_title: "结构上反脆弱",
           fmt_sub: "你的整份档案就是一个普通文件夹，几十年后在任何电脑上都能直接打开，没有私有数据库需要抢救。",
           fmt_link: '查看完整的 <a href="https://github.com/YYMFSC/treeringlog/blob/main/DATA_FORMAT.md">DATA_FORMAT.md 规范</a>，包含 <code>media_index.json</code> 与 AES-256 冷备 ZIP 结构。',
+          trust_t: "零追踪器 · 随时欢迎抓包验证",
+          trust_d: "不含任何统计、广告或崩溃上报 SDK。开启飞行模式，记录、搜索、看图、导出 ZIP 照样正常使用。唯一可能联网的 3 个地址（仅在你主动配置或点击时触发）：你的 AI 接口（<code>generativelanguage.googleapis.com</code> 或自定义地址）、GitHub 同步（<code>api.github.com</code>）、手动检查更新（<code>yymfsc.github.io</code>）。欢迎用 RethinkDNS、NetGuard 或 PCAPdroid 自行检验。",
           story_title: "为什么它和传统厂商不一样",
           story_p1: "传统软件把你的人生存在厂商服务器上，限制导出、按年收租，甚至有一天突然停服。",
           story_p2: "TreeRingLog 反过来做：没有服务器、没有中间商。你存下来的每一条记录，就是你和家人的纯文本专属记忆库。",
@@ -721,6 +729,8 @@
           fmt_title: "構造から壊れにくい",
           fmt_sub: "アーカイブは普通のフォルダです。数十年後でもどのパソコンからでもそのまま開けます。",
           fmt_link: '<code>media_index.json</code> と AES-256 バックアップ仕様を含む <a href="https://github.com/YYMFSC/treeringlog/blob/main/DATA_FORMAT.md">DATA_FORMAT.md</a> を読む。',
+          trust_t: "トラッカーゼロ・いつでも検証可能",
+          trust_d: "分析・広告・クラッシュ送信 SDK は一切なし。機内モードでも記録・検索・写真表示・ZIP 書き出しが動きます。通信先はあなたが設定・操作したときのみ：自身の AI API（<code>generativelanguage.googleapis.com</code> 等）、GitHub 同期（<code>api.github.com</code>）、手動更新確認（<code>yymfsc.github.io</code>）。RethinkDNS や PCAPdroid での検証を歓迎します。",
           story_title: "従来のクラウドアプリとの違い",
           story_p1: "従来のアプリは人生の記録を企業サーバーに閉じ込め、エクスポートを縛り、年額を取り続けます。",
           story_p2: "TreeRingLog は逆です。サーバーも仲介者もなし。残した記録はそのまま家族専用の Markdown 記憶庫になります。",
@@ -766,6 +776,8 @@
           fmt_title: "구조적으로 견고한 설계",
           fmt_sub: "전체 아카이브는 일반 폴더입니다. 수십 년 뒤 어떤 컴퓨터에서도 바로 열 수 있습니다.",
           fmt_link: '<code>media_index.json</code>과 AES-256 백업 구조를 포함한 <a href="https://github.com/YYMFSC/treeringlog/blob/main/DATA_FORMAT.md">DATA_FORMAT.md</a> 규격을 확인하세요.',
+          trust_t: "추적기 제로 · 직접 검증 환영",
+          trust_d: "분석·광고·크래시 수집 SDK가 전혀 없습니다. 비행기 모드에서도 기록·검색·사진·ZIP 백업이 작동합니다. 네트워크는 직접 설정하거나 누른 경우에만 연결됩니다: 본인 AI API(<code>generativelanguage.googleapis.com</code> 등), GitHub 동기화(<code>api.github.com</code>), 수동 업데이트 확인(<code>yymfsc.github.io</code>). RethinkDNS·PCAPdroid로 언제든 검증하세요.",
           story_title: "기존 클라우드 앱과 다른 이유",
           story_p1: "기존 앱은 당신의 삶을 업체 서버에 가두고 내보내기를 제한하며 매년 구독료를 받습니다.",
           story_p2: "TreeRingLog는 반대입니다. 서버도 중개인도 없습니다. 저장한 기록이 곧 가족 전용 Markdown 기억 저장소입니다.",
@@ -811,6 +823,8 @@
           fmt_title: "Antifrágil por diseño",
           fmt_sub: "Tu archivo es una carpeta normal que podrás abrir en cualquier ordenador dentro de décadas.",
           fmt_link: 'Lee la especificación completa <a href="https://github.com/YYMFSC/treeringlog/blob/main/DATA_FORMAT.md">DATA_FORMAT.md</a> con <code>media_index.json</code> y copias ZIP AES-256.',
+          trust_t: "Cero rastreadores. Compruébalo tú mismo.",
+          trust_d: "Sin SDK de analítica, anuncios ni reportes de fallos. En modo avión todo funciona offline. La app solo se conecta a lo que tú activas: tu API de IA (<code>generativelanguage.googleapis.com</code> o URL propia), GitHub (<code>api.github.com</code>) o actualización manual (<code>yymfsc.github.io</code>). Audita el tráfico con RethinkDNS, NetGuard o PCAPdroid.",
           story_title: "No es otra app en la nube",
           story_p1: "Las apps tradicionales guardan tu vida en servidores ajenos, bloquean exportaciones y te cobran renta cada año.",
           story_p2: "TreeRingLog hace lo contrario: sin servidor y sin intermediarios. Todo se guarda como una memoria abierta en Markdown para ti y tu familia.",
@@ -856,6 +870,8 @@
           fmt_title: "Antifragil durch Struktur",
           fmt_sub: "Dein Archiv ist ein normaler Ordner, den du noch in Jahrzehnten auf jedem Computer öffnen kannst.",
           fmt_link: 'Lies die vollständige <a href="https://github.com/YYMFSC/treeringlog/blob/main/DATA_FORMAT.md">DATA_FORMAT.md-Spezifikation</a> inkl. <code>media_index.json</code> und AES-256-ZIP.',
+          trust_t: "Null Tracker. Prüf es selbst.",
+          trust_d: "Keine Analyse-, Werbe- oder Crash-SDKs. Im Flugmodus läuft alles offline. Verbindungen entstehen nur auf deine Aktion: eigene KI-API (<code>generativelanguage.googleapis.com</code> oder eigene URL), GitHub-Sync (<code>api.github.com</code>) oder manuelles Update-Prüfen (<code>yymfsc.github.io</code>). Prüf den Traffic gern mit RethinkDNS, NetGuard oder PCAPdroid.",
           story_title: "Keine weitere Cloud-App",
           story_p1: "Klassische Apps speichern dein Leben auf fremden Servern, sperren Exporte und kassieren jedes Jahr Miete.",
           story_p2: "TreeRingLog dreht das um: kein Server, kein Mittelsmann. Alles liegt als offenes Markdown-Archiv für dich und deine Familie vor.",

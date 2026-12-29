@@ -67,6 +67,19 @@ See [DATA_FORMAT.md](./DATA_FORMAT.md) for the complete specification.
 
 ---
 
+## Network Transparency & Zero Trackers (Verify It Yourself)
+
+TreeRingLog contains **zero analytics, ad, crash-reporting, or telemetry SDKs** (only AndroidX, OkHttp, Coil, and zip4j).
+
+- **Works offline in Airplane Mode:** Capture, search, view photos, and export cold backup ZIPs without any network connection.
+- **Only 3 optional network endpoints** (triggered solely when you configure or tap them):
+  - `generativelanguage.googleapis.com` (or your own OpenAI-compatible Base URL) — only when you add an API key and use AI.
+  - `api.github.com` — only when you add a GitHub PAT and tap Push/Pull.
+  - `yymfsc.github.io` — only when you manually tap **Check Update**.
+- **Audit it yourself:** Inspect traffic anytime with RethinkDNS, NetGuard, or PCAPdroid.
+
+---
+
 ## Standard vs. Pro
 
 No recurring subscriptions. Personal daily logging stays free forever; Pro is a single one-time purchase.

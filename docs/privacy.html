@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy — TreeRingLog</title>
+  <style>
+    :root {
+      --bg: #f4f3ef;
+      --surface: #ffffff;
+      --ink: #181a1d;
+      --muted: #5a5d63;
+      --line: #d4d0c7;
+      --navy: #1f3857;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0d131c;
+        --surface: #161f2b;
+        --ink: #eceef2;
+        --muted: #a7b0bc;
+        --line: #2d3a4b;
+        --navy: #9ac0eb;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.68;
+    }
+    .wrap {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 40px 24px 64px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 32px;
+    }
+    a { color: var(--navy); }
+    h1 { margin: 0 0 6px; font-size: 30px; letter-spacing: -0.02em; }
+    .meta { margin: 0 0 24px; color: var(--muted); font-size: 14px; }
+    h2 { margin: 28px 0 8px; font-size: 18px; }
+    p, li { color: var(--ink); font-size: 15px; }
+    ul { padding-left: 20px; }
+    .back { display: inline-block; margin-bottom: 18px; font-size: 14px; text-decoration: none; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="./">← Back to TreeRingLog</a>
+    <article class="card">
+      <h1>Privacy Policy</h1>
+      <p class="meta">App: TreeRingLog (<code>io.github.yymfsc.treeringlog</code>) · Effective date: December 29, 2026</p>
+
+      <p>
+        TreeRingLog is a local-first Android application developed by YYMF. We do not operate a backend server, do not require user accounts, do not run advertising SDKs, and do not collect analytics or telemetry.
+      </p>
+
+      <h2>1. Data Stored on Your Device</h2>
+      <ul>
+        <li><strong>Journal &amp; archive files:</strong> Your people list, profiles, monthly Markdown logs, and media index JSON files are stored locally inside the app's private storage directory.</li>
+        <li><strong>Credentials &amp; settings:</strong> Any optional API keys (Gemini or OpenAI-compatible) and GitHub Personal Access Tokens you enter are stored locally using Android's <code>EncryptedSharedPreferences</code> (AES-256). They are never transmitted to the developer.</li>
+        <li><strong>Biometric lock:</strong> If you enable the app lock, authentication is handled locally by the Android system biometric prompt. TreeRingLog does not receive or store biometric data.</li>
+      </ul>
+
+      <h2>2. Media &amp; Permissions</h2>
+      <ul>
+        <li>TreeRingLog follows a zero-copy approach: photos, videos, and audio stay in your device's system storage.</li>
+        <li>Media permissions are used only to capture, display, link, and re-locate your files via <code>MediaStore</code>, and to copy them into a backup ZIP or mirror folder when you explicitly trigger an export.</li>
+      </ul>
+
+      <h2>3. Optional Third-Party Connections (User-Configured)</h2>
+      <p>Network requests happen only when you explicitly configure and use these optional features:</p>
+      <ul>
+        <li><strong>AI features (BYOK):</strong> When you send a message or run Markdown distillation, the relevant prompt text is sent directly from your device to the API endpoint you configured (for example, Google Gemini API or your chosen OpenAI-compatible base URL) using your own API key. Those providers process data under their own privacy policies.</li>
+        <li><strong>GitHub sync:</strong> When you configure a GitHub Personal Access Token and repository, TreeRingLog connects directly to the GitHub API to push/pull your Markdown archive files. Local <code>content://</code> URI mappings are never pushed to GitHub.</li>
+      </ul>
+
+      <h2>4. Backups &amp; Data Deletion</h2>
+      <p>
+        You control all backups. Uninstalling TreeRingLog removes its local app storage (including any unsynced Markdown files and stored credentials). Original photos and videos in your system gallery and any ZIP/mirror backups you exported remain untouched.
+      </p>
+
+      <h2>5. Children's Privacy</h2>
+      <p>
+        Because TreeRingLog collects no personal data on developer servers, it does not knowingly collect personal information from children. Parents or guardians control any family archive data stored locally on their device.
+      </p>
+
+      <h2>6. Changes to This Policy</h2>
+      <p>
+        If future versions introduce new features affecting privacy (such as Google Play Billing for Pro purchases), this page will be updated with a new effective date before those changes ship.
+      </p>
+
+      <h2>7. Contact</h2>
+      <p>
+        If you have questions about this policy, email <a href="mailto:shencui78@gmail.com">shencui78@gmail.com</a> or open an issue at
+        <a href="https://github.com/YYMFSC/treeringlog/issues">github.com/YYMFSC/treeringlog/issues</a>.
+      </p>
+    </article>
+  </div>
+</body>
+</html>

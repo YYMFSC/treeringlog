@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Terms of Use — TreeRingLog</title>
+  <style>
+    :root {
+      --bg: #f4f3ef;
+      --surface: #ffffff;
+      --ink: #181a1d;
+      --muted: #5a5d63;
+      --line: #d4d0c7;
+      --navy: #1f3857;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0d131c;
+        --surface: #161f2b;
+        --ink: #eceef2;
+        --muted: #a7b0bc;
+        --line: #2d3a4b;
+        --navy: #9ac0eb;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.68;
+    }
+    .wrap {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 40px 24px 64px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 32px;
+    }
+    a { color: var(--navy); }
+    h1 { margin: 0 0 6px; font-size: 30px; letter-spacing: -0.02em; }
+    .meta { margin: 0 0 24px; color: var(--muted); font-size: 14px; }
+    h2 { margin: 28px 0 8px; font-size: 18px; }
+    p, li { color: var(--ink); font-size: 15px; }
+    ul { padding-left: 20px; }
+    .back { display: inline-block; margin-bottom: 18px; font-size: 14px; text-decoration: none; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="./">← Back to TreeRingLog</a>
+    <article class="card">
+      <h1>Terms of Use</h1>
+      <p class="meta">App: TreeRingLog (<code>io.github.yymfsc.treeringlog</code>) · Effective date: December 29, 2026</p>
+
+      <h2>1. License</h2>
+      <p>
+        TreeRingLog is closed-source commercial software developed by YYMF. You are granted a personal, non-exclusive license to use the app on your Android devices. The accompanying data format specification (<code>DATA_FORMAT.md</code>) is published openly so you can read, process, and migrate your own files freely.
+      </p>
+
+      <h2>2. Your Content &amp; Backups</h2>
+      <p>
+        You retain full ownership of all text, profiles, media indexes, and exported backups you create with TreeRingLog. Because the app operates locally without a developer-operated cloud, you are responsible for maintaining regular backups (such as cold backup ZIPs or GitHub sync) and safeguarding any AES-256 backup passwords. Lost encryption passwords cannot be recovered.
+      </p>
+
+      <h2>3. Bring Your Own Key (BYOK) &amp; Third-Party Services</h2>
+      <p>
+        If you connect your own API keys (such as Google Gemini or OpenAI-compatible services) or GitHub Personal Access Tokens, you are solely responsible for complying with those providers' terms, protecting your keys, and covering any usage fees billed by them.
+      </p>
+
+      <h2>4. Pro Purchases</h2>
+      <p>
+        Optional Pro upgrades are offered as a one-time purchase where available via Google Play. Purchases and refund requests are governed by Google Play's policies.
+      </p>
+
+      <h2>5. Disclaimer of Warranty</h2>
+      <p>
+        TreeRingLog is provided "as is" without warranties of any kind. To the maximum extent permitted by law, YYMF is not liable for data loss caused by device failure, accidental deletion, forgotten backup passwords, or third-party API/storage outages.
+      </p>
+
+      <h2>6. Contact</h2>
+      <p>
+        Questions about these terms? Email <a href="mailto:shencui78@gmail.com">shencui78@gmail.com</a> or open an issue at
+        <a href="https://github.com/YYMFSC/treeringlog/issues">github.com/YYMFSC/treeringlog/issues</a>.
+      </p>
+    </article>
+  </div>
+</body>
+</html>

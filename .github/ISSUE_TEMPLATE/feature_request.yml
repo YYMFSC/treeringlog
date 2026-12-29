@@ -1,0 +1,17 @@
+name: Feature Request
+description: Suggest an improvement or new capability for TreeRingLog
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem would this solve?
+      description: Briefly describe the workflow or pain point.
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: Proposed idea
+      description: How should it work while staying local-first and plain Markdown?

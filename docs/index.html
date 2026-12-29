@@ -105,6 +105,16 @@
     }
     .nav-links a { color: var(--muted); }
     .nav-links a:hover { color: var(--ink); text-decoration: none; }
+    .lang-select {
+      font: inherit;
+      font-size: 13px;
+      color: var(--ink);
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 4px 8px;
+      cursor: pointer;
+    }
 
     /* Hero */
     .hero {
@@ -398,10 +408,18 @@
         <span>TreeRingLog</span>
       </a>
       <nav class="nav-links" aria-label="Primary">
-        <a href="#format" class="hide-sm">Data Format</a>
-        <a href="#pricing">Pricing</a>
-        <a href="https://github.com/YYMFSC/treeringlog/issues">Issues</a>
-        <a href="privacy.html">Privacy</a>
+        <a href="#format" class="hide-sm" data-i18n="nav_format">Data Format</a>
+        <a href="#pricing" data-i18n="nav_pricing">Pricing</a>
+        <a href="https://github.com/YYMFSC/treeringlog/issues" data-i18n="nav_issues">Issues</a>
+        <a href="privacy.html" data-i18n="nav_privacy">Privacy</a>
+        <select id="lang-switch" class="lang-select" aria-label="Language">
+          <option value="en">EN</option>
+          <option value="zh">中文</option>
+          <option value="ja">日本語</option>
+          <option value="ko">한국어</option>
+          <option value="es">ES</option>
+          <option value="de">DE</option>
+        </select>
       </nav>
     </div>
   </header>
@@ -409,16 +427,16 @@
   <main class="wrap">
     <div class="hero">
       <div>
-        <span class="eyebrow">Local-First Android App</span>
-        <h1>A 20-year memory archive stored as plain Markdown.</h1>
-        <p class="lead">
+        <span class="eyebrow" data-i18n="eyebrow">Local-First Android App</span>
+        <h1 data-i18n="hero_title">A 20-year memory archive stored as plain Markdown.</h1>
+        <p class="lead" data-i18n="hero_lead">
           Capture thoughts, photos, and milestones in seconds. Keep everything in open text files on your device—no cloud lock-in, no backend that can shut down, and no subscription traps.
         </p>
         <div class="actions">
-          <a class="btn btn-primary" href="#download">Google Play (Coming Soon)</a>
-          <a class="btn btn-secondary" href="https://github.com/YYMFSC/treeringlog/blob/main/DATA_FORMAT.md">Open Data Spec</a>
+          <a class="btn btn-primary" href="#download" data-i18n="cta_play">Google Play (Coming Soon)</a>
+          <a class="btn btn-secondary" href="https://github.com/YYMFSC/treeringlog/blob/main/DATA_FORMAT.md" data-i18n="cta_spec">Open Data Spec</a>
         </div>
-        <p class="subnote">
+        <p class="subnote" data-i18n="hero_note">
           Android application is closed-source commercial software. Data format specification and docs are public on GitHub.
         </p>
       </div>
@@ -427,12 +445,12 @@
       <div class="phone" aria-label="Sample journal entry preview">
         <div class="phone-top">
           <span class="phone-pill">people/me/logs/2026-12.md</span>
-          <span>Offline</span>
+          <span data-i18n="mock_offline">Offline</span>
         </div>
         <div class="entry-card">
           <div class="entry-date">2026-12-29 · 21:15</div>
-          <p class="entry-title">A small thought for the future</p>
-          <p class="entry-body">
+          <p class="entry-title" data-i18n="mock_title1">A small thought for the future</p>
+          <p class="entry-body" data-i18n="mock_body1">
             Went for a walk after dinner and realized how many small decisions end up becoming turning points years later.
           </p>
           <div class="tags">
@@ -441,9 +459,9 @@
           </div>
         </div>
         <div class="entry-card" style="margin-bottom:0;">
-          <div class="entry-date">Cold Backup · ZIP</div>
+          <div class="entry-date" data-i18n="mock_date2">Cold Backup · ZIP</div>
           <p class="entry-title">repo/ + media/ + manifest.json</p>
-          <p class="entry-body">
+          <p class="entry-body" data-i18n="mock_body2">
             Zero-copy photos stay in your gallery. Export uncompressed to your drive whenever you want.
           </p>
         </div>
@@ -452,26 +470,26 @@
 
     <div class="pillars" aria-label="Core principles">
       <div class="pillar">
-        <h3>Zero Server</h3>
-        <p>No accounts, no backend, no telemetry. Works offline forever even if we vanish.</p>
+        <h3 data-i18n="p1_t">Zero Server</h3>
+        <p data-i18n="p1_d">No accounts, no backend, no telemetry. Works offline forever even if we vanish.</p>
       </div>
       <div class="pillar">
-        <h3>Plain Markdown</h3>
-        <p>Standard UTF-8 text with YAML frontmatter. Open it in Obsidian, VS Code, or any AI.</p>
+        <h3 data-i18n="p2_t">Plain Markdown</h3>
+        <p data-i18n="p2_d">Standard UTF-8 text with YAML frontmatter. Open it in Obsidian, VS Code, or any AI.</p>
       </div>
       <div class="pillar">
-        <h3>Zero-Copy Photos</h3>
-        <p>Originals stay in your system gallery. Index JSON keeps storage lean and re-linkable.</p>
+        <h3 data-i18n="p3_t">Zero-Copy Photos</h3>
+        <p data-i18n="p3_d">Originals stay in your system gallery. Index JSON keeps storage lean and re-linkable.</p>
       </div>
       <div class="pillar">
-        <h3>BYOK AI</h3>
-        <p>Optional Gemini or OpenAI-compatible key stored encrypted on your phone. No markup.</p>
+        <h3 data-i18n="p4_t">BYOK AI</h3>
+        <p data-i18n="p4_d">Optional Gemini or OpenAI-compatible key stored encrypted on your phone. No markup.</p>
       </div>
     </div>
 
     <section id="format">
-      <h2>Antifragile by structure</h2>
-      <p class="section-sub">
+      <h2 data-i18n="fmt_title">Antifragile by structure</h2>
+      <p class="section-sub" data-i18n="fmt_sub">
         Your life archive is a plain folder you can browse on any computer decades from now. No proprietary database to rescue.
       </p>
       <div class="spec-grid">
@@ -508,99 +526,99 @@
 - Exports cold backup ZIPs to an external drive.</pre>
         </div>
       </div>
-      <p style="margin-top:16px;font-size:14px;">
+      <p style="margin-top:16px;font-size:14px;" data-i18n-html="fmt_link">
         Read the full <a href="https://github.com/YYMFSC/treeringlog/blob/main/DATA_FORMAT.md">DATA_FORMAT.md specification</a> including <code>media_index.json</code> and AES-256 cold backup ZIP layout.
       </p>
     </section>
 
     <section id="story">
-      <h2>Why I built TreeRingLog</h2>
+      <h2 data-i18n="story_title">Why I built TreeRingLog</h2>
       <div class="story">
-        <p>
+        <p data-i18n="story_p1">
           I wanted to build a 20-year digital time capsule for my family—something my kid could actually open and read decades from now.
         </p>
-        <p>
+        <p data-i18n="story_p2">
           Cloud note apps shut down, lock exports behind clunky formats, or quietly double their annual fees. Plain Markdown files written 30 years ago still open instantly today.
         </p>
-        <p>
+        <p data-i18n="story_p3">
           TreeRingLog gives you a calm, five-second mobile capture experience on top of an open folder of text files, with zero-copy photos and optional BYOK AI—so your memories belong solely to you.
         </p>
-        <p class="sig">— YYMF (independent Android developer)</p>
+        <p class="sig" data-i18n="story_sig">— YYMF (independent Android developer)</p>
       </div>
     </section>
 
     <section id="pricing">
-      <h2>Simple, transparent pricing</h2>
-      <p class="section-sub">
+      <h2 data-i18n="price_title">Simple, transparent pricing</h2>
+      <p class="section-sub" data-i18n="price_sub">
         Personal daily logging is free forever. Upgrade once to Pro if you want deeper retrieval, encrypted incremental backups, and printable keepsakes. No subscriptions.
       </p>
       <div class="table-wrap">
         <table>
           <thead>
             <tr>
-              <th>Feature</th>
-              <th class="center">Standard (Free)</th>
-              <th class="center">Pro (One-Time)</th>
+              <th data-i18n="th_feature">Feature</th>
+              <th class="center" data-i18n="th_free">Standard (Free)</th>
+              <th class="center" data-i18n="th_pro">Pro (One-Time)</th>
             </tr>
           </thead>
           <tbody>
             <tr>
-              <td>Quick capture (6 templates, auto-draft recovery)</td>
+              <td data-i18n="r1">Quick capture (6 templates, auto-draft recovery)</td>
               <td class="center check">✓</td>
               <td class="center check">✓</td>
             </tr>
             <tr>
-              <td>One-tap photo/video capture &amp; zero-copy media library</td>
+              <td data-i18n="r2">One-tap photo/video capture &amp; zero-copy media library</td>
               <td class="center check">✓</td>
               <td class="center check">✓</td>
             </tr>
             <tr>
-              <td>Calendar view, full-text &amp; <code>#tag</code> search</td>
+              <td data-i18n="r3">Calendar view, full-text &amp; #tag search</td>
               <td class="center check">✓</td>
               <td class="center check">✓</td>
             </tr>
             <tr>
-              <td>Launcher shortcuts &amp; Quick Action home widget</td>
+              <td data-i18n="r4">Launcher shortcuts &amp; Quick Action home widget</td>
               <td class="center check">✓</td>
               <td class="center check">✓</td>
             </tr>
             <tr>
-              <td>Optional GitHub private repo sync &amp; full backup ZIP</td>
+              <td data-i18n="r5">Optional GitHub private repo sync &amp; full backup ZIP</td>
               <td class="center check">✓</td>
               <td class="center check">✓</td>
             </tr>
             <tr>
-              <td>Basic AI chat (<code>profile.md</code> + current month)</td>
+              <td data-i18n="r6">Basic AI chat (profile.md + current month)</td>
               <td class="center check">✓</td>
               <td class="center check">✓</td>
             </tr>
             <tr>
-              <td>Cross-year AI memory retrieval with media cards</td>
+              <td data-i18n="r7">Cross-year AI memory retrieval with media cards</td>
               <td class="center dash">—</td>
               <td class="center check">✓</td>
             </tr>
             <tr>
-              <td>External AI profile bridge (prompt + <code>.md</code> import)</td>
+              <td data-i18n="r8">External AI profile bridge (prompt + .md import)</td>
               <td class="center dash">—</td>
               <td class="center check">✓</td>
             </tr>
             <tr>
-              <td>Incremental &amp; AES-256 encrypted cold backup ZIP</td>
+              <td data-i18n="r9">Incremental &amp; AES-256 encrypted cold backup ZIP</td>
               <td class="center dash">—</td>
               <td class="center check">✓</td>
             </tr>
             <tr>
-              <td>Folder / external drive incremental mirror sync</td>
+              <td data-i18n="r10">Folder / external drive incremental mirror sync</td>
               <td class="center dash">—</td>
               <td class="center check">✓</td>
             </tr>
             <tr>
-              <td>Yearly A4 printable PDF keepsake &amp; “On This Day” cards</td>
+              <td data-i18n="r11">Yearly A4 printable PDF keepsake &amp; “On This Day” cards</td>
               <td class="center dash">—</td>
               <td class="center check">✓</td>
             </tr>
             <tr>
-              <td>Biometric / passcode lock &amp; 3 extra dual-mode themes</td>
+              <td data-i18n="r12">Biometric / passcode lock &amp; 3 extra dual-mode themes</td>
               <td class="center dash">—</td>
               <td class="center check">✓</td>
             </tr>
@@ -610,13 +628,13 @@
     </section>
 
     <section id="download">
-      <h2>Feedback &amp; updates</h2>
-      <p class="section-sub">
+      <h2 data-i18n="dl_title">Feedback &amp; updates</h2>
+      <p class="section-sub" data-i18n="dl_sub">
         TreeRingLog is actively maintained. Follow progress, report bugs, or suggest ideas directly on GitHub.
       </p>
       <div class="actions">
-        <a class="btn btn-primary" href="https://github.com/YYMFSC/treeringlog/issues">Open GitHub Issues</a>
-        <a class="btn btn-secondary" href="https://github.com/YYMFSC/treeringlog">View Public Docs Repo</a>
+        <a class="btn btn-primary" href="https://github.com/YYMFSC/treeringlog/issues" data-i18n="dl_issues">Open GitHub Issues</a>
+        <a class="btn btn-secondary" href="https://github.com/YYMFSC/treeringlog" data-i18n="dl_repo">View Public Docs Repo</a>
       </div>
     </section>
   </main>
@@ -625,12 +643,274 @@
     <div class="wrap foot">
       <span>© 2026 YYMF · TreeRingLog</span>
       <div class="foot-links">
-        <a href="https://github.com/YYMFSC/treeringlog/blob/main/DATA_FORMAT.md">Data Format</a>
-        <a href="privacy.html">Privacy Policy</a>
-        <a href="terms.html">Terms of Use</a>
-        <a href="https://github.com/YYMFSC/treeringlog/issues">Support</a>
+        <a href="https://github.com/YYMFSC/treeringlog/blob/main/DATA_FORMAT.md" data-i18n="f_format">Data Format</a>
+        <a href="privacy.html" data-i18n="f_privacy">Privacy Policy</a>
+        <a href="terms.html" data-i18n="f_terms">Terms of Use</a>
+        <a href="https://github.com/YYMFSC/treeringlog/issues" data-i18n="f_support">Support</a>
       </div>
     </div>
   </footer>
+
+  <script>
+    (function () {
+      const I18N = {
+        en: {},
+        zh: {
+          title: "TreeRingLog — 本地优先的纯文本人生记忆底稿",
+          nav_format: "数据规范", nav_pricing: "定价", nav_issues: "反馈", nav_privacy: "隐私政策",
+          eyebrow: "本地优先 Android 应用",
+          hero_title: "用纯 Markdown 保存 20 年的人生数字时间胶囊。",
+          hero_lead: "几秒钟记下想法、照片与重要时刻。所有数据都以开放纯文本保存在本地——不绑死云端、没有倒闭停服风险、没有订阅套路。",
+          cta_play: "Google Play（即将上线）", cta_spec: "查看数据规范",
+          hero_note: "Android 应用本体为闭源商业软件；数据格式规范与文档在 GitHub 公开。",
+          mock_offline: "离线可用",
+          mock_title1: "留给未来的一个小念头",
+          mock_body1: "晚饭后散步时突然想到，很多当时觉得微不足道的小决定，几年后回头看都是人生拐点。",
+          mock_date2: "冷备份 · ZIP",
+          mock_body2: "照片不重复复制，留在系统相册。随时一键导出无压缩冷备份到硬盘。",
+          p1_t: "零服务器", p1_d: "无账号、无后端、无统计上报。就算我们明天消失，软件照样离线可用。",
+          p2_t: "纯 Markdown", p2_d: "标准 UTF-8 文本 + YAML 文件头。用 Obsidian、VS Code 或任何 AI 都能读。",
+          p3_t: "照片零复制", p3_d: "原图留在系统相册，索引 JSON 轻巧清晰，换机可自动找回关联。",
+          p4_t: "自带 Key (BYOK)", p4_d: "可选接入自己的 Gemini 或 OpenAI 兼容 Key，加密存本机，无加价订阅。",
+          fmt_title: "结构上反脆弱",
+          fmt_sub: "你的整份档案就是一个普通文件夹，几十年后在任何电脑上都能直接打开，没有私有数据库需要抢救。",
+          fmt_link: '查看完整的 <a href="https://github.com/YYMFSC/treeringlog/blob/main/DATA_FORMAT.md">DATA_FORMAT.md 规范</a>，包含 <code>media_index.json</code> 与 AES-256 冷备 ZIP 结构。',
+          story_title: "为什么做 TreeRingLog",
+          story_p1: "我想给家人留一个 20 年的数字时间胶囊——几十年后孩子真的能打开、能读懂的东西。",
+          story_p2: "云笔记会停服、会把导出锁进难用的格式，或者悄悄涨年费。而三十年前写的纯 Markdown 文本，今天依然能秒开。",
+          story_p3: "TreeRingLog 把轻快的五秒手机记录体验，建立在开放纯文本文件夹之上，配合零复制相册与可选 BYOK AI，让记忆完全归你所有。",
+          story_sig: "— YYMF（独立 Android 开发者）",
+          price_title: "简单透明的定价",
+          price_sub: "个人日常记录永久免费。需要跨年检索、加密增量备份和打印纪念册时，一次买断 Pro 即可，无年费订阅。",
+          th_feature: "功能", th_free: "标准版（免费）", th_pro: "Pro（一次买断）",
+          r1: "随手速记（6 套模板、自动草稿防丢）",
+          r2: "一键拍照/录像与零复制媒体库",
+          r3: "日历视图、全文搜索与 #标签检索",
+          r4: "桌面快捷方式与速记小组件",
+          r5: "可选 GitHub 私有仓库同步与全量备份 ZIP",
+          r6: "基础 AI 对话（profile.md + 当月上下文）",
+          r7: "跨年 AI 记忆检索与关联媒体卡片",
+          r8: "外部 AI 档案桥接（指令模板 + .md 导入）",
+          r9: "增量备份与 AES-256 加密冷备 ZIP",
+          r10: "移动硬盘 / 文件夹增量镜像同步",
+          r11: "年度 A4 可打印 PDF 纪念册与「往年今日」卡片",
+          r12: "指纹 / 密码应用锁与 3 套高级双模式主题",
+          dl_title: "反馈与更新",
+          dl_sub: "TreeRingLog 持续维护中，欢迎直接在 GitHub 关注进度、反馈问题或提出建议。",
+          dl_issues: "打开 GitHub Issues", dl_repo: "查看公开文档仓库",
+          f_format: "数据规范", f_privacy: "隐私政策", f_terms: "使用条款", f_support: "支持"
+        },
+        ja: {
+          title: "TreeRingLog — ローカルファーストのプレーン Markdown ライフログ",
+          nav_format: "データ仕様", nav_pricing: "料金", nav_issues: "Issues", nav_privacy: "プライバシー",
+          eyebrow: "ローカルファースト Android アプリ",
+          hero_title: "プレーン Markdown で残す、20 年の記憶アーカイブ。",
+          hero_lead: "思いや写真、節目を数秒で記録。すべてのデータは端末上のオープンなテキストファイルに保存—クラウド依存なし、サービス終了リスクなし、サブスクなし。",
+          cta_play: "Google Play（近日公開）", cta_spec: "データ仕様を見る",
+          hero_note: "Android アプリ本体はクローズドソースの商用ソフトです。データ仕様とドキュメントを GitHub で公開しています。",
+          mock_offline: "オフライン",
+          mock_title1: "未来へ残す小さなメモ",
+          mock_body1: "夕食後の散歩中、当時は些細だと思っていた決断が何年か後に大きな転機になっていたと気づいた。",
+          mock_date2: "コールドバックアップ · ZIP",
+          mock_body2: "写真は複製せず端末ギャラリーに保持。いつでも無圧縮 ZIP でドライブに書き出せます。",
+          p1_t: "サーバーゼロ", p1_d: "アカウント不要、バックエンドなし、計測なし。私たちが消えてもオフラインで動き続けます。",
+          p2_t: "プレーン Markdown", p2_d: "UTF-8 テキストと YAML フロントマター。Obsidian や VS Code、将来の AI でも開けます。",
+          p3_t: "写真ゼロコピー", p3_d: "元画像はギャラリーのまま。軽量な JSON 索引で容量を節約し、再リンクも可能。",
+          p4_t: "BYOK AI", p4_d: "自分の Gemini / OpenAI 互換キーを端末内に暗号化保存。手数料や AI サブスクなし。",
+          fmt_title: "構造から壊れにくい",
+          fmt_sub: "アーカイブは普通のフォルダです。数十年後でもどのパソコンからでもそのまま開けます。",
+          fmt_link: '<code>media_index.json</code> と AES-256 バックアップ仕様を含む <a href="https://github.com/YYMFSC/treeringlog/blob/main/DATA_FORMAT.md">DATA_FORMAT.md</a> を読む。',
+          story_title: "作った理由",
+          story_p1: "家族のために、何十年後も子どもが本当に開いて読める 20 年のデジタルタイムカプセルを作りたかったからです。",
+          story_p2: "クラウドノートは終了したり、エクスポートを縛ったり、年額を値上げしたりします。30 年前のプレーンテキストは今も一瞬で開けます。",
+          story_p3: "TreeRingLog は 5 秒で書ける軽快なモバイル体験と、オープンなテキストフォルダを組み合わせています。",
+          story_sig: "— YYMF（個人 Android 開発者）",
+          price_title: "シンプルな料金体系",
+          price_sub: "日常の記録は永久無料。クロス検索や暗号化増分バックアップ、PDF 記念冊が必要な方は買い切り Pro へ。サブスクなし。",
+          th_feature: "機能", th_free: "Standard（無料）", th_pro: "Pro（買い切り）",
+          r1: "クイック記録（6 テンプレート、下書き自動保存）",
+          r2: "ワンタップ撮影とゼロコピーメディア管理",
+          r3: "カレンダー表示・全文検索・#タグ検索",
+          r4: "ショートカットとクイック操作ウィジェット",
+          r5: "任意の GitHub プライベート同期とフル ZIP バックアップ",
+          r6: "基本 AI チャット（profile.md + 当月）",
+          r7: "年をまたぐ AI 記憶検索と関連メディアカード",
+          r8: "外部 AI ブリッジ（プロンプト + .md 取込）",
+          r9: "増分・AES-256 暗号化コールドバックアップ ZIP",
+          r10: "外付けドライブ / フォルダへの増分ミラー同期",
+          r11: "年間 A4 印刷用 PDF 記念冊・振り返りカード",
+          r12: "生体認証 / パスコードロックと追加 3 テーマ",
+          dl_title: "フィードバックと更新",
+          dl_sub: "不具合報告や機能リクエストは GitHub Issues からお気軽にお寄せください。",
+          dl_issues: "GitHub Issues を開く", dl_repo: "公開ドキュメントを見る",
+          f_format: "データ仕様", f_privacy: "プライバシー", f_terms: "利用規約", f_support: "サポート"
+        },
+        ko: {
+          title: "TreeRingLog — 로컬 우선 순수 Markdown 라이프 로그",
+          nav_format: "데이터 규격", nav_pricing: "가격", nav_issues: "Issues", nav_privacy: "개인정보",
+          eyebrow: "로컬 우선 Android 앱",
+          hero_title: "순수 Markdown으로 남기는 20년 기억 아카이브.",
+          hero_lead: "생각과 사진, 순간을 몇 초 만에 기록하세요. 모든 기록은 기기 내 오픈 텍스트 파일로 저장됩니다—클라우드 종속 없음, 서비스 종료 걱정 없음, 구독 없음.",
+          cta_play: "Google Play (출시 예정)", cta_spec: "데이터 규격 보기",
+          hero_note: "Android 앱은 클로즈드 소스 상용 소프트웨어이며, 데이터 규격과 문서만 GitHub에 공개합니다.",
+          mock_offline: "오프라인",
+          mock_title1: "미래에 남기는 작은 생각",
+          mock_body1: "저녁 산책 중 당시엔 사소해 보였던 작은 결정들이 몇 년 뒤 인생의 전환점이 되었음을 깨달았다.",
+          mock_date2: "콜드 백업 · ZIP",
+          mock_body2: "사진은 복제하지 않고 갤러리에 보관합니다. 언제든 무압축 ZIP으로 드라이브에 내보낼 수 있습니다.",
+          p1_t: "제로 서버", p1_d: "계정 없음, 백엔드 없음, 추적 없음. 우리가 사라져도 오프라인으로 계속 작동합니다.",
+          p2_t: "순수 Markdown", p2_d: "표준 UTF-8 텍스트와 YAML 헤더. Obsidian, VS Code, 어떤 AI에서도 열 수 있습니다.",
+          p3_t: "사진 제로 카피", p3_d: "원본은 시스템 갤러리에 유지됩니다. 가벼운 JSON 인덱스로 저장공간을 아끼고 재연결합니다.",
+          p4_t: "BYOK AI", p4_d: "본인의 Gemini / OpenAI 호환 키를 기기에 암호화 저장합니다. 추가 요금 없음.",
+          fmt_title: "구조적으로 견고한 설계",
+          fmt_sub: "전체 아카이브는 일반 폴더입니다. 수십 년 뒤 어떤 컴퓨터에서도 바로 열 수 있습니다.",
+          fmt_link: '<code>media_index.json</code>과 AES-256 백업 구조를 포함한 <a href="https://github.com/YYMFSC/treeringlog/blob/main/DATA_FORMAT.md">DATA_FORMAT.md</a> 규격을 확인하세요.',
+          story_title: "만든 이유",
+          story_p1: "수십 년 뒤 아이가 직접 열어 읽을 수 있는 가족만의 20년 디지털 타임캡슐을 만들고 싶었습니다.",
+          story_p2: "클라우드 노트 앱은 종료되거나 내보내기를 제한하거나 구독료를 올립니다. 순수 텍스트는 언제나 즉시 열립니다.",
+          story_p3: "TreeRingLog는 5초 만에 기록하는 모바일 경험 위에 오픈 텍스트 폴더와 BYOK AI를 결합했습니다.",
+          story_sig: "— YYMF (독립 Android 개발자)",
+          price_title: "단순하고 투명한 가격",
+          price_sub: "개인 일상 기록은 평생 무료입니다. 교차 검색, 암호화 증분 백업, PDF 기념책이 필요하면 Pro를 한 번만 구매하세요.",
+          th_feature: "기능", th_free: "Standard (무료)", th_pro: "Pro (1회 결제)",
+          r1: "빠른 기록 (템플릿 6종, 임시저장 자동 복구)",
+          r2: "원탭 사진/영상 촬영 및 제로 카피 미디어 보관함",
+          r3: "캘린더 보기, 전체 텍스트 및 #태그 검색",
+          r4: "앱 단축키 및 홈 화면 빠른 위젯",
+          r5: "선택형 GitHub 비공개 저장소 동기화 및 전체 ZIP 백업",
+          r6: "기본 AI 채팅 (profile.md + 당월)",
+          r7: "연도 교차 AI 기억 검색 및 미디어 카드",
+          r8: "외부 AI 프로필 브리지 (프롬프트 + .md 가져오기)",
+          r9: "증분 및 AES-256 암호화 콜드 백업 ZIP",
+          r10: "외장 드라이브 / 폴더 증분 미러 동기화",
+          r11: "연간 A4 인쇄용 PDF 기념책 및 오늘의 추억 카드",
+          r12: "생체 인증 / 비밀번호 잠금 및 추가 테마 3종",
+          dl_title: "피드백 및 업데이트",
+          dl_sub: "버그 제보나 기능 제안은 GitHub Issues에서 바로 남겨 주세요.",
+          dl_issues: "GitHub Issues 열기", dl_repo: "공개 문서 저장소 보기",
+          f_format: "데이터 규격", f_privacy: "개인정보 처리방침", f_terms: "이용약관", f_support: "지원"
+        },
+        es: {
+          title: "TreeRingLog — Diario local en Markdown plano",
+          nav_format: "Formato", nav_pricing: "Precios", nav_issues: "Issues", nav_privacy: "Privacidad",
+          eyebrow: "App Android Local-First",
+          hero_title: "Un archivo de memoria de 20 años en Markdown plano.",
+          hero_lead: "Captura ideas, fotos e hitos en segundos. Todo se guarda en archivos de texto abiertos en tu dispositivo: sin nube cautiva, sin servidores que cierren y sin suscripciones.",
+          cta_play: "Google Play (Próximamente)", cta_spec: "Ver especificación",
+          hero_note: "La app Android es software comercial de código cerrado. La especificación del formato y la documentación son públicas en GitHub.",
+          mock_offline: "Sin conexión",
+          mock_title1: "Una pequeña idea para el futuro",
+          mock_body1: "Paseando tras la cena me di cuenta de cuántas decisiones pequeñas acaban siendo puntos de inflexión años después.",
+          mock_date2: "Copia fría · ZIP",
+          mock_body2: "Las fotos se quedan en tu galería sin duplicarse. Exporta sin comprimir a tu disco cuando quieras.",
+          p1_t: "Cero servidor", p1_d: "Sin cuentas, sin backend, sin telemetría. Funciona sin conexión para siempre.",
+          p2_t: "Markdown plano", p2_d: "Texto UTF-8 estándar con YAML. Ábrelo en Obsidian, VS Code o cualquier IA.",
+          p3_t: "Fotos sin duplicar", p3_d: "Los originales siguen en tu galería. Un índice JSON ligero mantiene todo enlazable.",
+          p4_t: "BYOK IA", p4_d: "Usa tu propia clave de Gemini o compatible con OpenAI, cifrada en el dispositivo.",
+          fmt_title: "Antifrágil por diseño",
+          fmt_sub: "Tu archivo es una carpeta normal que podrás abrir en cualquier ordenador dentro de décadas.",
+          fmt_link: 'Lee la especificación completa <a href="https://github.com/YYMFSC/treeringlog/blob/main/DATA_FORMAT.md">DATA_FORMAT.md</a> con <code>media_index.json</code> y copias ZIP AES-256.',
+          story_title: "Por qué creé TreeRingLog",
+          story_p1: "Quería crear una cápsula del tiempo digital de 20 años para mi familia, algo que mi hijo pueda abrir y leer dentro de décadas.",
+          story_p2: "Las apps en la nube cierran, bloquean exportaciones o suben sus cuotas. El texto plano escrito hace 30 años sigue abriéndose al instante.",
+          story_p3: "TreeRingLog combina una captura móvil de cinco segundos con archivos abiertos y control total de tus recuerdos.",
+          story_sig: "— YYMF (desarrollador Android independiente)",
+          price_title: "Precios simples y transparentes",
+          price_sub: "El registro diario es gratis para siempre. Actualiza una sola vez a Pro si quieres búsqueda entre años, copias cifradas y PDF imprimibles.",
+          th_feature: "Función", th_free: "Estándar (Gratis)", th_pro: "Pro (Pago único)",
+          r1: "Captura rápida (6 plantillas, borrador automático)",
+          r2: "Foto/vídeo en un toque y galería sin duplicar",
+          r3: "Vista de calendario, búsqueda de texto y #etiquetas",
+          r4: "Atajos del lanzador y widget de acción rápida",
+          r5: "Sincronización opcional con repo privado de GitHub y ZIP completo",
+          r6: "Chat IA básico (profile.md + mes actual)",
+          r7: "Búsqueda IA entre años con tarjetas multimedia",
+          r8: "Puente IA externo (prompt + importar .md)",
+          r9: "Copia ZIP incremental y cifrada con AES-256",
+          r10: "Sincronización espejo incremental a carpeta o disco",
+          r11: "PDF anual A4 imprimible y tarjetas «Un día como hoy»",
+          r12: "Bloqueo biométrico / código y 3 temas adicionales",
+          dl_title: "Comentarios y novedades",
+          dl_sub: "Sigue el progreso, reporta errores o sugiere mejoras directamente en GitHub.",
+          dl_issues: "Abrir GitHub Issues", dl_repo: "Ver repositorio público",
+          f_format: "Formato de datos", f_privacy: "Privacidad", f_terms: "Términos", f_support: "Soporte"
+        },
+        de: {
+          title: "TreeRingLog — Lokales Lebensarchiv in reinem Markdown",
+          nav_format: "Datenformat", nav_pricing: "Preise", nav_issues: "Issues", nav_privacy: "Datenschutz",
+          eyebrow: "Local-First Android-App",
+          hero_title: "Ein 20-Jahre-Erinnerungsarchiv in reinem Markdown.",
+          hero_lead: "Halte Gedanken, Fotos und Meilensteine in Sekunden fest. Alles liegt in offenen Textdateien auf deinem Gerät – ohne Cloud-Zwang, ohne Server-Ausfall und ohne Abo-Fallen.",
+          cta_play: "Google Play (Bald verfügbar)", cta_spec: "Datenformat ansehen",
+          hero_note: "Die Android-App ist Closed-Source-Software. Datenformat und Dokumentation sind öffentlich auf GitHub.",
+          mock_offline: "Offline",
+          mock_title1: "Ein kleiner Gedanke für die Zukunft",
+          mock_body1: "Beim Abendspaziergang wurde mir klar, wie viele kleine Entscheidungen Jahre später zu Wendepunkten werden.",
+          mock_date2: "Kalt-Backup · ZIP",
+          mock_body2: "Fotos bleiben ohne Duplikate in deiner Galerie. Jederzeit unkomprimiert auf Laufwerk exportieren.",
+          p1_t: "Kein Server", p1_d: "Keine Konten, kein Backend, keine Telemetrie. Läuft dauerhaft offline.",
+          p2_t: "Reines Markdown", p2_d: "Standard-UTF-8-Text mit YAML. Öffnen mit Obsidian, VS Code oder jeder KI.",
+          p3_t: "Zero-Copy-Fotos", p3_d: "Originale bleiben in der Galerie. Ein schlanker JSON-Index spart Speicherplatz.",
+          p4_t: "BYOK-KI", p4_d: "Eigener Gemini- oder OpenAI-kompatibler Schlüssel, lokal verschlüsselt gespeichert.",
+          fmt_title: "Antifragil durch Struktur",
+          fmt_sub: "Dein Archiv ist ein normaler Ordner, den du noch in Jahrzehnten auf jedem Computer öffnen kannst.",
+          fmt_link: 'Lies die vollständige <a href="https://github.com/YYMFSC/treeringlog/blob/main/DATA_FORMAT.md">DATA_FORMAT.md-Spezifikation</a> inkl. <code>media_index.json</code> und AES-256-ZIP.',
+          story_title: "Warum ich TreeRingLog gebaut habe",
+          story_p1: "Ich wollte eine digitale 20-Jahre-Zeitkapsel für meine Familie schaffen – lesbar auch in Jahrzehnten.",
+          story_p2: "Cloud-Notizen schließen, sperren Exporte oder erhöhen Jahresgebühren. Reiner Text öffnet sich auch nach 30 Jahren sofort.",
+          story_p3: "TreeRingLog verbindet schnelles mobiles Erfassen mit offenen Textdateien, die allein dir gehören.",
+          story_sig: "— YYMF (unabhängiger Android-Entwickler)",
+          price_title: "Einfache, transparente Preise",
+          price_sub: "Tägliche Einträge bleiben dauerhaft kostenlos. Pro ist ein einmaliger Kauf für Suche, verschlüsselte Backups und PDF-Erinnerungsbücher.",
+          th_feature: "Funktion", th_free: "Standard (Gratis)", th_pro: "Pro (Einmalig)",
+          r1: "Schnellerfassung (6 Vorlagen, automatische Entwürfe)",
+          r2: "Ein-Tap-Foto/Video & Zero-Copy-Mediathek",
+          r3: "Kalenderansicht, Volltext- & #Tag-Suche",
+          r4: "App-Shortcuts & Schnellaktions-Widget",
+          r5: "Optionale GitHub-Sync & vollständiges ZIP-Backup",
+          r6: "Basis-KI-Chat (profile.md + aktueller Monat)",
+          r7: "Jahresübergreifende KI-Suche mit Medienkarten",
+          r8: "Externe KI-Brücke (Prompt + .md-Import)",
+          r9: "Inkrementelles & AES-256-verschlüsseltes ZIP-Backup",
+          r10: "Inkrementelle Spiegel-Sync auf Ordner / Laufwerk",
+          r11: "Jährliches A4-Druck-PDF & „An diesem Tag“-Karten",
+          r12: "Biometrie-/Code-Sperre & 3 zusätzliche Themes",
+          dl_title: "Feedback & Updates",
+          dl_sub: "Melde Fehler oder teile Ideen direkt auf GitHub.",
+          dl_issues: "GitHub Issues öffnen", dl_repo: "Öffentliches Doku-Repo",
+          f_format: "Datenformat", f_privacy: "Datenschutz", f_terms: "Nutzungsbedingungen", f_support: "Support"
+        }
+      };
+
+      const sel = document.getElementById("lang-switch");
+      const textEls = Array.from(document.querySelectorAll("[data-i18n]"));
+      const htmlEls = Array.from(document.querySelectorAll("[data-i18n-html]"));
+      const defaults = { title: document.title };
+      textEls.forEach(el => { defaults[el.dataset.i18n] = el.textContent; });
+      htmlEls.forEach(el => { defaults[el.dataset.i18nHtml] = el.innerHTML; });
+
+      function apply(lang) {
+        const dict = I18N[lang] || I18N.en;
+        document.documentElement.lang = lang in I18N ? lang : "en";
+        document.title = dict.title || defaults.title;
+        textEls.forEach(el => {
+          const k = el.dataset.i18n;
+          el.textContent = dict[k] || defaults[k];
+        });
+        htmlEls.forEach(el => {
+          const k = el.dataset.i18nHtml;
+          el.innerHTML = dict[k] || defaults[k];
+        });
+        sel.value = lang in I18N ? lang : "en";
+      }
+
+      const saved = (() => { try { return localStorage.getItem("trl_lang"); } catch { return null; } })();
+      apply(saved && saved in I18N ? saved : "en");
+      sel.addEventListener("change", () => {
+        try { localStorage.setItem("trl_lang", sel.value); } catch {}
+        apply(sel.value);
+      });
+    })();
+  </script>
 </body>
 </html>

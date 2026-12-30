@@ -67,6 +67,16 @@ See [DATA_FORMAT.md](./DATA_FORMAT.md) for the complete specification.
 
 ---
 
+## Optional: Sync to Your Own Private GitHub Repo (3 Steps)
+
+You do **not** need to fork or copy this repository. TreeRingLog creates all archive files automatically.
+
+1. **Create an empty Private repo** on GitHub (e.g., `family-memory-repo`). Make sure visibility is set to **Private**. Do not add a README or `.gitignore`.
+2. **Create a Fine-grained PAT:** GitHub → Settings → Developer settings → Personal access tokens → **Fine-grained tokens** → Generate new token → **Only select repositories** (pick only that private repo) → Repository permissions → **Contents: Read and write**.
+3. **Connect in TreeRingLog:** Settings → GitHub Sync → enter your **Token**, **Owner** (username), **Repo**, and **Branch** (`main`) → **Save** → **Push**.
+
+---
+
 ## Network Transparency & Zero Trackers (Verify It Yourself)
 
 TreeRingLog contains **zero analytics, ad, crash-reporting, or telemetry SDKs** (only AndroidX, OkHttp, Coil, and zip4j).
